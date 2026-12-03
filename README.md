@@ -16,21 +16,21 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-116%20hrs%2049%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-117%20hrs-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Python                   6 hrs 52 mins       ██████░░░░░░░░░░░░░░░░░░░   22.29 % 
-C++                      5 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   18.01 % 
-C#                       3 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   09.83 % 
-Markdown                 2 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
-C                        2 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
+C                        7 hrs 36 mins       █████░░░░░░░░░░░░░░░░░░░░   18.59 % 
+Python                   6 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
+C++                      5 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
+Markdown                 3 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
+Lua                      3 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
 
 🔥 Editors: 
-Harness                  28 hrs 54 mins      ███████████████████████░░   93.76 % 
-VS Code                  1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.24 % 
+Harness                  38 hrs 37 mins      ████████████████████████░   94.46 % 
+VS Code                  2 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -40,5 +40,5 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 2026/12/02 15:11:04 UTC
+ Last Updated on 2026/12/03 19:43:48 UTC
 <!--END_SECTION:waka-->
