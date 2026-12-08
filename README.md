@@ -22,15 +22,15 @@ Here are some ideas to get you started:
 
 ```text
 💬 Programming Languages: 
-C                        15 hrs 17 mins      ██████████░░░░░░░░░░░░░░░   38.14 % 
-Markdown                 5 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
-Lua                      3 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
-C++                      2 hrs 34 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
-Other                    2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
+C                        15 hrs 11 mins      ███████████░░░░░░░░░░░░░░   44.41 % 
+Markdown                 4 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
+Lua                      3 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.19 % 
+Other                    2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
+C++                      1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
 
 🔥 Editors: 
-Harness                  37 hrs 53 mins      ████████████████████████░   94.46 % 
-VS Code                  2 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
+Harness                  32 hrs 6 mins       ███████████████████████░░   93.85 % 
+VS Code                  2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -40,5 +40,5 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 2026/12/07 00:25:02 UTC
+ Last Updated on 2026/12/08 06:08:48 UTC
 <!--END_SECTION:waka-->
