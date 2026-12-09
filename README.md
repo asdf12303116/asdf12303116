@@ -16,29 +16,47 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-147%20hrs%2032%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-148%20hrs%2056%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-C                        15 hrs 11 mins      ███████████░░░░░░░░░░░░░░   44.41 % 
-Markdown                 4 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
-Lua                      3 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.19 % 
-Other                    2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
-C++                      1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
+C                        15 hrs 11 mins      ██████████░░░░░░░░░░░░░░░   41.59 % 
+Markdown                 4 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
+Lua                      3 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
+Other                    2 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
+C++                      1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
 
 🔥 Editors: 
-Harness                  32 hrs 6 mins       ███████████████████████░░   93.85 % 
-VS Code                  2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
+Harness                  34 hrs 20 mins      ███████████████████████░░   93.99 % 
+VS Code                  2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
+Opencode Cli             5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 34 hrs 25 mins (94.24%)
+
+✍️ 11,415 lines written by AI, 485 lines written by hand (95.92% AI-written)
+
+🔤 75,146 Input Tokens, 15,586 Output Tokens
+
+💵 $3.54 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 1 AI Prompts
+
+DeepSeek                 13,494 lines        █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 95.92% of written lines came from AI
+📝 Concise Prompter — average 36 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🚀 High AI Trust — 9.01% of changed lines were hand-edited
 ```
 
 
- Last Updated on 2026/12/08 06:08:48 UTC
+ Last Updated on 2026/12/09 03:48:52 UTC
 <!--END_SECTION:waka-->
