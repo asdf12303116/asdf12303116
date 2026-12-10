@@ -16,31 +16,31 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-148%20hrs%2056%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-151%20hrs%2026%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-C                        15 hrs 11 mins      ██████████░░░░░░░░░░░░░░░   41.59 % 
-Markdown                 4 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
-Lua                      3 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
-Other                    2 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
-C++                      1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
+C                        11 hrs 33 mins      █████████░░░░░░░░░░░░░░░░   37.05 % 
+Markdown                 4 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
+Lua                      3 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
+Other                    2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
+CMake                    1 hr 28 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
 
 🔥 Editors: 
-Harness                  34 hrs 20 mins      ███████████████████████░░   93.99 % 
-VS Code                  2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
-Opencode Cli             5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+Harness                  29 hrs              ███████████████████████░░   92.98 % 
+VS Code                  2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.73 % 
+Opencode Cli             5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
 OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 hrs 25 mins (94.24%)
+⏱ AI Coding Time: 29 hrs 5 mins (93.27%)
 
-✍️ 11,415 lines written by AI, 485 lines written by hand (95.92% AI-written)
+✍️ 11,350 lines written by AI, 485 lines written by hand (95.9% AI-written)
 
 🔤 75,146 Input Tokens, 15,586 Output Tokens
 
@@ -48,15 +48,15 @@ OpenCode                 0 secs              ░░░░░░░░░░░�
 
 🧠 1 AI Sessions, 1 AI Prompts
 
-DeepSeek                 13,494 lines        █████████████████████████   100.00 % 
+DeepSeek                 13,316 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 95.92% of written lines came from AI
+🤖 AI-Driven — 95.9% of written lines came from AI
 📝 Concise Prompter — average 36 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 9.01% of changed lines were hand-edited
+🚀 High AI Trust — 9.12% of changed lines were hand-edited
 ```
 
 
- Last Updated on 2026/12/09 03:48:52 UTC
+ Last Updated on 2026/12/10 07:43:19 UTC
 <!--END_SECTION:waka-->
