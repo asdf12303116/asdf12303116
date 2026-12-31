@@ -22,20 +22,18 @@ Here are some ideas to get you started:
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 58 mins       ████████████████████████░   97.74 % 
-PowerShell               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+Other                    2 hrs 58 mins       █████████████████████████   98.18 % 
+PowerShell               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
 
 🔥 Editors: 
-Opencode Cli             2 hrs 50 mins       ███████████████████████░░   93.37 % 
-OpenCode                 11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.19 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+Opencode Cli             2 hrs 50 mins       ███████████████████████░░   93.79 % 
+OpenCode                 11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 1 min (99.55%)
+⏱ AI Coding Time: 3 hrs 1 min (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -55,5 +53,5 @@ DeepSeek                 0 lines             ░░░░░░░░░░░�
 ```
 
 
- Last Updated on 2026/12/30 23:49:42 UTC
+ Last Updated on 2026/12/31 23:45:54 UTC
 <!--END_SECTION:waka-->
